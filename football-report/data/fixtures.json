@@ -1,6 +1,6 @@
 {
  "season": 2026,
- "fetched_at": "2026-11-28T17:03+09:00",
+ "fetched_at": "2026-11-29T16:42+09:00",
  "notes": [
   "프리미어리그: 경기 목록을 가져오지 못함 (400 Client Error:  for url: https://api.football-data.org/v4/competitions/PL/matches?season=2026)",
   "라리가: 경기 목록을 가져오지 못함 (400 Client Error:  for url: https://api.football-data.org/v4/competitions/PD/matches?season=2026)"
@@ -2049,12 +2049,16 @@
    "kickoff_utc": "2026-11-28T14:30:00Z",
    "home": "1. FSV Mainz 05",
    "away": "1. FC Union Berlin",
-   "finished": false,
-   "home_score": null,
-   "away_score": null,
-   "ht_home": null,
-   "ht_away": null,
-   "goals": [],
+   "finished": true,
+   "home_score": 2,
+   "away_score": 1,
+   "ht_home": 0,
+   "ht_away": 1,
+   "goals": [
+    "0-1 M. Aebischer 37'",
+    "1-1 P. Tietz 85'",
+    "2-1 A. Caci 92'"
+   ],
    "result_source": "https://www.openligadb.de"
   },
   {
@@ -2067,11 +2071,11 @@
    "kickoff_utc": "2026-11-28T14:30:00Z",
    "home": "Hamburger SV",
    "away": "FC Bayern München",
-   "finished": false,
-   "home_score": null,
-   "away_score": null,
-   "ht_home": null,
-   "ht_away": null,
+   "finished": true,
+   "home_score": 0,
+   "away_score": 0,
+   "ht_home": 0,
+   "ht_away": 0,
    "goals": [],
    "result_source": "https://www.openligadb.de"
   },
@@ -2085,12 +2089,18 @@
    "kickoff_utc": "2026-11-28T14:30:00Z",
    "home": "1. FC Köln",
    "away": "SV 07 Elversberg",
-   "finished": false,
-   "home_score": null,
-   "away_score": null,
-   "ht_home": null,
-   "ht_away": null,
-   "goals": [],
+   "finished": true,
+   "home_score": 5,
+   "away_score": 0,
+   "ht_home": 3,
+   "ht_away": 0,
+   "goals": [
+    "1-0 M. Bülter 8'",
+    "2-0 S. El Mala 16'",
+    "3-0 M. Bülter 39'",
+    "4-0 M. Bülter 63'",
+    "5-0 S. El Mala 68'"
+   ],
    "result_source": "https://www.openligadb.de"
   },
   {
@@ -2103,12 +2113,22 @@
    "kickoff_utc": "2026-11-28T14:30:00Z",
    "home": "SC Paderborn 07",
    "away": "FC Schalke 04",
-   "finished": false,
-   "home_score": null,
-   "away_score": null,
-   "ht_home": null,
-   "ht_away": null,
-   "goals": [],
+   "finished": true,
+   "home_score": 8,
+   "away_score": 1,
+   "ht_home": 3,
+   "ht_away": 0,
+   "goals": [
+    "1-0 Jano ter Horst 21'",
+    "2-0 S. Marino 39'",
+    "3-0 S. Marino 49'",
+    "4-0 S. Tigges 55'",
+    "5-0 S. Marino 57'",
+    "5-1 A. Aouchiche 59'",
+    "6-1 D. Zeitler 73'",
+    "7-1 G. Vidovic 85' (PK)",
+    "8-1 Felix Götze 96'"
+   ],
    "result_source": "https://www.openligadb.de"
   },
   {
@@ -2121,12 +2141,17 @@
    "kickoff_utc": "2026-11-28T17:30:00Z",
    "home": "VfB Stuttgart",
    "away": "Eintracht Frankfurt",
-   "finished": false,
-   "home_score": null,
-   "away_score": null,
-   "ht_home": null,
-   "ht_away": null,
-   "goals": [],
+   "finished": true,
+   "home_score": 2,
+   "away_score": 2,
+   "ht_home": 1,
+   "ht_away": 1,
+   "goals": [
+    "1-0 G. Prömel 42'",
+    "1-1 A. Knauff 47'",
+    "2-1 L. Jaquez 54'",
+    "2-2 Younes Ebnoutalib 62'"
+   ],
    "result_source": "https://www.openligadb.de"
   },
   {
