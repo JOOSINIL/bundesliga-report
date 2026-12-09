@@ -405,6 +405,16 @@
    "stopped": null,
    "usd": 0.0,
    "finished": "2026-12-08T20:01+09:00"
+  },
+  {
+   "started": "2026-12-09T20:42+09:00",
+   "analyzed": 0,
+   "failed": 108,
+   "squads": 0,
+   "teams": 0,
+   "stopped": null,
+   "usd": 0.0,
+   "finished": "2026-12-09T20:42+09:00"
   }
  ]
 }
