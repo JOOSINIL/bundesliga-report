@@ -1,6 +1,6 @@
 {
  "season": 2026,
- "fetched_at": "2026-12-12T00:24+09:00",
+ "fetched_at": "2026-12-12T23:56+09:00",
  "notes": [
   "프리미어리그: 경기 목록을 가져오지 못함 (400 Client Error:  for url: https://api.football-data.org/v4/competitions/PL/matches?season=2026)",
   "라리가: 경기 목록을 가져오지 못함 (400 Client Error:  for url: https://api.football-data.org/v4/competitions/PD/matches?season=2026)"
@@ -2430,12 +2430,17 @@
    "kickoff_utc": "2026-12-11T19:30:00Z",
    "home": "Hamburger SV",
    "away": "FC Schalke 04",
-   "finished": false,
-   "home_score": null,
-   "away_score": null,
-   "ht_home": null,
-   "ht_away": null,
-   "goals": [],
+   "finished": true,
+   "home_score": 1,
+   "away_score": 3,
+   "ht_home": 0,
+   "ht_away": 3,
+   "goals": [
+    "0-1 K. Karaman 10'",
+    "0-2 M. Sylla 11'",
+    "0-3 Hee-Chan Hwang 49'",
+    "1-3 S. Bornauw 83'"
+   ],
    "result_source": "https://www.openligadb.de"
   },
   {
@@ -2453,7 +2458,9 @@
    "away_score": null,
    "ht_home": null,
    "ht_away": null,
-   "goals": [],
+   "goals": [
+    "1-0 A. Bah 17' (자책골)"
+   ],
    "result_source": "https://www.openligadb.de"
   },
   {
@@ -2489,7 +2496,9 @@
    "away_score": null,
    "ht_home": null,
    "ht_away": null,
-   "goals": [],
+   "goals": [
+    "1-0 M. Moore 5'"
+   ],
    "result_source": "https://www.openligadb.de"
   },
   {
@@ -3057,7 +3066,7 @@
    "season_label": "2026/27",
    "key": "BL1-83298",
    "matchday": 16,
-   "kickoff_utc": "2027-01-13T19:30:00Z",
+   "kickoff_utc": "2027-01-14T19:30:00Z",
    "home": "FC Schalke 04",
    "away": "SV Werder Bremen",
    "finished": false,
