@@ -1,6 +1,6 @@
 {
  "season": 2026,
- "fetched_at": "2026-12-12T23:56+09:00",
+ "fetched_at": "2026-12-13T22:37+09:00",
  "notes": [
   "프리미어리그: 경기 목록을 가져오지 못함 (400 Client Error:  for url: https://api.football-data.org/v4/competitions/PL/matches?season=2026)",
   "라리가: 경기 목록을 가져오지 못함 (400 Client Error:  for url: https://api.football-data.org/v4/competitions/PD/matches?season=2026)"
@@ -2453,13 +2453,18 @@
    "kickoff_utc": "2026-12-12T14:30:00Z",
    "home": "Borussia Dortmund",
    "away": "FC Augsburg",
-   "finished": false,
-   "home_score": null,
-   "away_score": null,
-   "ht_home": null,
-   "ht_away": null,
+   "finished": true,
+   "home_score": 4,
+   "away_score": 2,
+   "ht_home": 4,
+   "ht_away": 0,
    "goals": [
-    "1-0 A. Bah 17' (자책골)"
+    "1-0 A. Bah 17' (자책골)",
+    "2-0 Fabio Silva 27'",
+    "3-0 F. Nmecha 36'",
+    "4-0 S. Guirassy 41'",
+    "4-1 A. Kade 46'",
+    "4-2 F. Rieder 69'"
    ],
    "result_source": "https://www.openligadb.de"
   },
@@ -2473,12 +2478,16 @@
    "kickoff_utc": "2026-12-12T14:30:00Z",
    "home": "VfB Stuttgart",
    "away": "1. FC Union Berlin",
-   "finished": false,
-   "home_score": null,
-   "away_score": null,
-   "ht_home": null,
-   "ht_away": null,
-   "goals": [],
+   "finished": true,
+   "home_score": 2,
+   "away_score": 1,
+   "ht_home": 1,
+   "ht_away": 0,
+   "goals": [
+    "1-0 C. Führich 37'",
+    "2-0 B. El Khannouss 65'",
+    "2-1 T. Rothe 75'"
+   ],
    "result_source": "https://www.openligadb.de"
   },
   {
@@ -2491,13 +2500,17 @@
    "kickoff_utc": "2026-12-12T14:30:00Z",
    "home": "1. FC Köln",
    "away": "RB Leipzig",
-   "finished": false,
-   "home_score": null,
-   "away_score": null,
-   "ht_home": null,
-   "ht_away": null,
+   "finished": true,
+   "home_score": 4,
+   "away_score": 1,
+   "ht_home": 3,
+   "ht_away": 1,
    "goals": [
-    "1-0 M. Moore 5'"
+    "1-0 M. Moore 5'",
+    "2-0 M. Moore 32'",
+    "3-0 S. El Mala 36' (PK)",
+    "3-1 C. Baumgartner 46'",
+    "4-1 R. Ache 73'"
    ],
    "result_source": "https://www.openligadb.de"
   },
@@ -2511,12 +2524,18 @@
    "kickoff_utc": "2026-12-12T14:30:00Z",
    "home": "SC Paderborn 07",
    "away": "SV 07 Elversberg",
-   "finished": false,
-   "home_score": null,
-   "away_score": null,
-   "ht_home": null,
-   "ht_away": null,
-   "goals": [],
+   "finished": true,
+   "home_score": 1,
+   "away_score": 4,
+   "ht_home": 0,
+   "ht_away": 2,
+   "goals": [
+    "0-1 L. Petkov 43'",
+    "0-2 Francis Onyeka 46'",
+    "0-3 Noel Futkeu 49'",
+    "0-4 Francis Onyeka 51'",
+    "1-4 D. Zeitler 81'"
+   ],
    "result_source": "https://www.openligadb.de"
   },
   {
@@ -2529,12 +2548,17 @@
    "kickoff_utc": "2026-12-12T17:30:00Z",
    "home": "Borussia Mönchengladbach",
    "away": "Eintracht Frankfurt",
-   "finished": false,
-   "home_score": null,
-   "away_score": null,
-   "ht_home": null,
-   "ht_away": null,
-   "goals": [],
+   "finished": true,
+   "home_score": 2,
+   "away_score": 2,
+   "ht_home": 1,
+   "ht_away": 1,
+   "goals": [
+    "1-0 F. Neuhaus 6'",
+    "1-1 Younes Ebnoutalib 36'",
+    "2-1 W. Mohya 67'",
+    "2-2 J. Maluze 79'"
+   ],
    "result_source": "https://www.openligadb.de"
   },
   {
